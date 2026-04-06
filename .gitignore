@@ -205,3 +205,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+Claude-OpusConversation.txt
+Chat-Artifacts/*
+ReferenceDocs/*
+curriculum-7session.md
